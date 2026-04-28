@@ -1,0 +1,25 @@
+# params.yaml
+data:
+  max_seq_len: 128
+  vocab_size: null  # will be set dynamically from tokenizer
+
+training:
+  learning_rate: 0.0003
+  batch_size: 8
+  num_epochs: 10
+
+model:
+  hidden_dim: 768
+  num_layers: 12
+  num_heads: 12
+  max_seq_len: 128
+  dropout_rate: 0.1
+
+evaluation:
+  batch_size: 16
+  perplexity_only: true
+
+generation:
+  max_new_tokens: 50
+  temperature: 0.8
+  top_k: 50

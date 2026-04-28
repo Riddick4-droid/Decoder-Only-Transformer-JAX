@@ -1,0 +1,26 @@
+# dvc.yaml
+stages:
+  train:
+    cmd: "python train.py --data data/Bible.txt --checkpoint models/model_checkpoint.pkl"
+    deps:
+      - data/Bible.txt
+      - train.py
+      - model.py
+      - embedding.py
+      - decoder_block.py
+      - decoder_stack.py
+      - output_head.py
+      - utils.py
+      - config.py
+      - tokenizer.py
+    outs:
+      - models/model_checkpoint.pkl
+    params:
+      - training.learning_rate
+      - training.batch_size
+      - training.num_epochs
+      - model.hidden_dim
+      - model.num_layers
+      - model.num_heads
+      - model.max_seq_len
+      - model.dropout_rate

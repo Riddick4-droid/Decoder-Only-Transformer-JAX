@@ -1,0 +1,15 @@
+#core dependencies
+jax 
+flax 
+optax 
+dvc
+
+
+
+#tokenization & datasets
+transformers 
+torch
+numpy
+#torchdata 
+pandas
+grain
